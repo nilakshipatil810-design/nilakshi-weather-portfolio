@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">Live weather</p>
+      <h1>Weather Dashboard</h1>
+      <form id="search-form" class="search" autocomplete="off">
+        <label class="sr-only" for="city-input">City name</label>
+        <input id="city-input" name="city" type="search" placeholder="Search a city..." required>
+        <button type="submit">Search</button>
+      </form>
+    </header>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="weather" class="weather" hidden>
+      <div class="location-row">
+        <div>
+          <p id="location" class="location"></p>
+          <p id="time" class="time"></p>
+        </div>
+        <div id="condition" class="condition"></div>
+      </div>
+
+      <div class="metrics">
+        <article class="metric featured">
+          <span>Temperature</span>
+          <strong id="temperature">--</strong>
+          <small id="feels-like"></small>
+        </article>
+        <article class="metric">
+          <span>Humidity</span>
+          <strong id="humidity">--</strong>
+          <small>Relative humidity</small>
+        </article>
+        <article class="metric">
+          <span>Wind speed</span>
+          <strong id="wind">--</strong>
+          <small id="wind-direction"></small>
+        </article>
+        <article class="metric">
+          <span>Precipitation</span>
+          <strong id="precipitation">--</strong>
+          <small>Current</small>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
